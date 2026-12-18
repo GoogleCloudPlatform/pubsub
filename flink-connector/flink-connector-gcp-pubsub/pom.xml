@@ -40,11 +40,11 @@
         </executions>
         <configuration>
           <protocArtifact>
-            com.google.protobuf:protoc:3.25.3:exe:${os.detected.classifier}
+            com.google.protobuf:protoc:4.33.6:exe:${os.detected.classifier}
           </protocArtifact>
           <pluginId>grpc-java</pluginId>
           <pluginArtifact>
-            io.grpc:protoc-gen-grpc-java:1.49.2:exe:${os.detected.classifier}
+            io.grpc:protoc-gen-grpc-java:1.85.1:exe:${os.detected.classifier}
           </pluginArtifact>
           <protoSourceRoot>${project.basedir}/src/main/proto</protoSourceRoot>
         </configuration>
@@ -156,28 +156,13 @@
       <!-- Version is pulled from google-cloud-bom (loaded via the libraries-bom) -->
     </dependency>
     <dependency>
-      <groupId>com.google.guava</groupId>
-      <artifactId>guava-gwt</artifactId>
-      <version>32.1.2-jre</version>
-    </dependency>
-    <dependency>
       <groupId>io.grpc</groupId>
       <artifactId>grpc-auth</artifactId>
       <!-- Version is pulled from google-cloud-bom (loaded via the libraries-bom) -->
     </dependency>
     <dependency>
       <groupId>io.grpc</groupId>
-      <artifactId>grpc-netty</artifactId>
-      <!-- Version is pulled from google-cloud-bom (loaded via the libraries-bom) -->
-    </dependency>
-    <dependency>
-      <groupId>io.grpc</groupId>
       <artifactId>grpc-netty-shaded</artifactId>
-      <!-- Version is pulled from google-cloud-bom (loaded via the libraries-bom) -->
-    </dependency>
-    <dependency>
-      <groupId>io.grpc</groupId>
-      <artifactId>grpc-okhttp</artifactId>
       <!-- Version is pulled from google-cloud-bom (loaded via the libraries-bom) -->
     </dependency>
     <dependency>
